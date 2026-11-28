@@ -14,17 +14,18 @@ It is built for long-lived connections to devices and services — control proto
 
 ## ✨ What's New
 
-### Latest: v1.0.6 (November 2026)
+### Latest: v2.0.0 (November 2026)
 
-- **`engines.node` is the runtime floor again** — v1.0.5's `>=22.22.0` was the build and test toolchain's floor, not the client's. `engines.node` is back to `>=14.0.0` and the bundle is built for Node.js 14; `require()` still needs Node.js `^20.19.0` or `>=22.13.0` for `require(esm)`, and its error message now says so. The Node.js 22.22.0 toolchain floor moves to `devEngines`, which only applies when developing this package. No behaviour or API changes ([#37](https://github.com/CLDMV/stubborn-tcp/pull/37)).
-- [View full v1.0.6 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.6.md)
+- **`require()` returns the `StubbornTCP` class and nothing else** — the CommonJS entry is now the generic CLDMV shim, so `require("@cldmv/stubborn-tcp")` is the class itself, the same value `import` gives. The `.StubbornTCP` and `.default` alias properties the old entry attached to it are gone, so `const { StubbornTCP } = require(...)` and `require(...).default` become `const StubbornTCP = require("@cldmv/stubborn-tcp")`. `import` users are unaffected ([#56](https://github.com/CLDMV/stubborn-tcp/pull/56)).
+- **`dist/` is one minified file per module** — the build no longer bundles; `dist/` mirrors `src/` with `index.mjs`, `stubborn-tcp.mjs` and the CommonJS shim. Entry points and exports are unchanged ([#59](https://github.com/CLDMV/stubborn-tcp/pull/59)).
+- [View full v2.0.0 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v2/v2.0.0.md)
 
 ### Recent Releases
 
+- **v1.0.6** (November 2026) — `engines.node` is the runtime floor (`>=14.0.0`) again; the Node.js 22.22.0 toolchain floor moves to `devEngines` ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.6.md))
 - **v1.0.5** (November 2026) — Node.js 22.22.0 floor and complete TypeScript declarations for the instance API ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.5.md))
 - **v1.0.4** (October 2026) — TLS connections work, built `dist/` package with TypeScript declarations, and connection fixes for crashes, `failToConnect`, `open()` and idle timeouts ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.4.md))
 - **v1.0.3** (October 2025) — `debug: true` emits `debug` events instead of printing to the console; zero or negative timeouts disable the socket timeout ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.3.md))
-- **v1.0.2** (October 2025) — `data` event arguments become `(data, handle, instance)` ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.2.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/stubborn-tcp/tree/master/docs/changelog/) folder.**
 
