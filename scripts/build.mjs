@@ -2,12 +2,12 @@
  *
  *	@Project: @cldmv/stubborn-tcp
  *	@Filename: scripts/build.mjs
- *	@Date: 2026-11-28T18:20:00-08:00 (1795918800)
+ *	@Date: 2026-11-28T10:18:00-08:00 (1795889880)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-28T18:20:00-08:00 (1795918800)
+ *	@Last modified time: 2026-11-29T09:44:42-08:00 (1795974282)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
