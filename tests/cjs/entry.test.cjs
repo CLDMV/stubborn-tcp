@@ -35,9 +35,11 @@ test("require() returns the same StubbornTCP constructor as import", async () =>
 
 	assert.equal(cjs, esm.default);
 	assert.equal(cjs, esm.StubbornTCP);
-	// The generic shim attaches nothing to the class.
-	assert.equal(cjs.StubbornTCP, undefined);
-	assert.equal(cjs.default, undefined);
+	// The shim sets .default and the exported name on the class.
+	assert.equal(cjs.StubbornTCP, cjs);
+	assert.equal(cjs.default, cjs);
+	const { StubbornTCP } = cjs;
+	assert.equal(StubbornTCP, cjs);
 	assert.equal(typeof cjs, "function");
 	assert.equal(cjs.name, "StubbornTCP");
 });

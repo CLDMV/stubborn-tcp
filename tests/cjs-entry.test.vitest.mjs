@@ -33,25 +33,25 @@ describe("src/index.cjs", () => {
 		const cjs = require(shimPath);
 		expect(typeof cjs).toBe("function");
 		expect(cjs.name).toBe("StubbornTCP");
-		expect(cjs.StubbornTCP).toBeUndefined();
-		expect(cjs.default).toBeUndefined();
+		expect(cjs.StubbornTCP).toBe(cjs);
+		expect(cjs.default).toBe(cjs);
 		const instance = new cjs({ debug: false });
 		expect(instance).toBeInstanceOf(cjs);
 		instance.close();
 	});
 
-	it("is the ESM default, unmodified, in a fresh process", () => {
+	it("is the ESM default, with .default and .StubbornTCP on it, in a fresh process", () => {
 		// A fresh Node process so the ESM entry and require() share one module instance (Vitest's
-		// module runner would load a second copy) and nothing earlier has touched the class.
+		// module runner would load a second copy) and the result does not depend on earlier tests.
 		const script = `
 			const c = require(${JSON.stringify(shimPath)});
 			import(${JSON.stringify(pathToFileURL(esmPath).href)}).then((esm) => {
-				console.log(JSON.stringify([c === esm.default, c === esm.StubbornTCP, "StubbornTCP" in c, "default" in c]));
+				console.log(JSON.stringify([c === esm.default, c === esm.StubbornTCP, c.StubbornTCP === c, c.default === c]));
 			});
 		`;
 		const res = spawnSync(process.execPath, ["-e", script], { encoding: "utf8" });
 		expect(res.status).toBe(0);
-		expect(JSON.parse(res.stdout)).toEqual([true, true, false, false]);
+		expect(JSON.parse(res.stdout)).toEqual([true, true, true, true]);
 	});
 
 	it("throws ERR_REQUIRE_ESM with guidance when require(esm) is unavailable", () => {
