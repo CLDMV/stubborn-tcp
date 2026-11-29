@@ -14,11 +14,11 @@ It is built for long-lived connections to devices and services — control proto
 
 ## ✨ What's New
 
-### Latest: v2.0.0 (November 2026)
+### Latest: v1.0.7 (November 2026)
 
-- **`require()` returns the `StubbornTCP` class** — the CommonJS entry is now the generic CLDMV shim, so `require("@cldmv/stubborn-tcp")` is the class itself, the same value `import` gives, with `.StubbornTCP` and `.default` set on it. `const StubbornTCP = require(...)`, `const { StubbornTCP } = require(...)` and `require(...).default` all work. `import` users are unaffected ([#56](https://github.com/CLDMV/stubborn-tcp/pull/56)).
+- **Generic CJS shim, same `require()` result** — the CommonJS entry is now the generic CLDMV shim, and `require("@cldmv/stubborn-tcp")` is still the `StubbornTCP` class with `.default` and `.StubbornTCP` set on it. `const StubbornTCP = require(...)`, `const { StubbornTCP } = require(...)` and `require(...).default` all work, as in v1.0.6 ([#56](https://github.com/CLDMV/stubborn-tcp/pull/56), [#61](https://github.com/CLDMV/stubborn-tcp/pull/61)).
 - **`dist/` is one minified file per module** — the build no longer bundles; `dist/` mirrors `src/` with `index.mjs`, `stubborn-tcp.mjs` and the CommonJS shim. Entry points and exports are unchanged ([#59](https://github.com/CLDMV/stubborn-tcp/pull/59)).
-- [View full v2.0.0 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v2/v2.0.0.md)
+- [View full v1.0.7 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.7.md)
 
 ### Recent Releases
 
