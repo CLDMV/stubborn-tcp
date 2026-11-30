@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/stubborn-tcp
- *	@Filename: /tests/cjs-entry.test.vitest.mjs
+ *	@Filename: tests/cjs-entry.test.vitest.mjs
  *	@Date: 2026-10-03T11:28:50-07:00 (1791052130)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:30:29-08:00 (1793579429)
+ *	@Last modified time: 2026-11-28T09:56:05-08:00 (1795888565)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -22,20 +22,36 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "node:module";
 import { spawnSync } from "node:child_process";
+import { pathToFileURL } from "node:url";
 
 const require = createRequire(import.meta.url);
 const shimPath = require.resolve("../src/index.cjs");
+const esmPath = require.resolve("../src/index.mjs");
 
 describe("src/index.cjs", () => {
-	it("exports the constructor with StubbornTCP and default aliases", () => {
+	it("exports the StubbornTCP class itself, and it constructs", () => {
 		const cjs = require(shimPath);
 		expect(typeof cjs).toBe("function");
 		expect(cjs.name).toBe("StubbornTCP");
 		expect(cjs.StubbornTCP).toBe(cjs);
 		expect(cjs.default).toBe(cjs);
-		const instance = cjs({ debug: false });
+		const instance = new cjs({ debug: false });
 		expect(instance).toBeInstanceOf(cjs);
 		instance.close();
+	});
+
+	it("is the ESM default, with .default and .StubbornTCP on it, in a fresh process", () => {
+		// A fresh Node process so the ESM entry and require() share one module instance (Vitest's
+		// module runner would load a second copy) and the result does not depend on earlier tests.
+		const script = `
+			const c = require(${JSON.stringify(shimPath)});
+			import(${JSON.stringify(pathToFileURL(esmPath).href)}).then((esm) => {
+				console.log(JSON.stringify([c === esm.default, c === esm.StubbornTCP, c.StubbornTCP === c, c.default === c]));
+			});
+		`;
+		const res = spawnSync(process.execPath, ["-e", script], { encoding: "utf8" });
+		expect(res.status).toBe(0);
+		expect(JSON.parse(res.stdout)).toEqual([true, true, true, true]);
 	});
 
 	it("throws ERR_REQUIRE_ESM with guidance when require(esm) is unavailable", () => {

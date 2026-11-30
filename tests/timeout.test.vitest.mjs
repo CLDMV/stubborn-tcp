@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/stubborn-tcp
- *	@Filename: /tests/timeout.test.vitest.mjs
+ *	@Filename: tests/timeout.test.vitest.mjs
  *	@Date: 2026-10-03T11:18:02-07:00 (1791051482)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-03T11:39:20-07:00 (1791052760)
+ *	@Last modified time: 2026-11-28T09:56:07-08:00 (1795888567)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -25,7 +25,7 @@
  * the connected state.
  */
 import { describe, it, expect, afterEach } from "vitest";
-import StubbornTCP from "../src/index.mjs";
+import StubbornTCP from "@cldmv/stubborn-tcp";
 import { startSilentServer, waitFor, delay } from "./helpers/server.mjs";
 
 const cleanup = [];
