@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/stubborn-tcp
+ *	@Filename: types/src/stubborn-tcp.d.mts
+ *	@Date: 2025-10-06T17:04:41-07:00 (1759795481)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:56:04-08:00 (1795888564)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Stubborn TCP Client - Auto-reconnecting TCP socket wrapper
  *
  * A TCP client that stubbornly keeps trying to reconnect when connections fail.
