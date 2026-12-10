@@ -16,7 +16,7 @@ It is built for long-lived connections to devices and services — control proto
 
 ### Latest: v1.0.8 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 1.11.7, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#65](https://github.com/CLDMV/stubborn-tcp/pull/65), [#67](https://github.com/CLDMV/stubborn-tcp/pull/67), [#68](https://github.com/CLDMV/stubborn-tcp/pull/68)). The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#65](https://github.com/CLDMV/stubborn-tcp/pull/65), [#67](https://github.com/CLDMV/stubborn-tcp/pull/67), [#68](https://github.com/CLDMV/stubborn-tcp/pull/68), [#70](https://github.com/CLDMV/stubborn-tcp/pull/70)). The published package is unchanged.
 - [View full v1.0.8 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.8.md)
 
 ### Recent Releases
