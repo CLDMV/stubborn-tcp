@@ -1,6 +1,6 @@
 {
 	"name": "@cldmv/stubborn-tcp",
-	"version": "1.0.8",
+	"version": "1.0.9",
 	"description": "A stubbornly persistent TCP client that automatically reconnects when connections fail",
 	"type": "module",
 	"main": "./dist/index.cjs",
