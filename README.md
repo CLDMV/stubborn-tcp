@@ -14,17 +14,17 @@ It is built for long-lived connections to devices and services — control proto
 
 ## ✨ What's New
 
-### Latest: v1.0.9 (December 2026)
+### Latest: v1.0.10 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/vitest-runner` 2.2.1, `@cldmv/configs` 1.7.1 and `@eslint/markdown` 9.0.0 ([#72](https://github.com/CLDMV/stubborn-tcp/pull/72), [#74](https://github.com/CLDMV/stubborn-tcp/pull/74), [#75](https://github.com/CLDMV/stubborn-tcp/pull/75)). 2.2.1 makes `flatted` a dependency of the runner, so coverage no longer depends on another package hoisting it. The published package is unchanged.
-- [View full v1.0.9 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.9.md)
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which passes a `--config` through to the coverage merge ([#77](https://github.com/CLDMV/stubborn-tcp/pull/77)). Dev dependency only; no runtime code changed.
+- [View full v1.0.10 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.10.md)
 
 ### Recent Releases
 
+- **v1.0.9** (December 2026) — `@cldmv/vitest-runner` 2.2.1 and `@cldmv/configs` 1.7.1 (dev dependencies only); no runtime change ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.9.md))
 - **v1.0.8** (December 2026) — Dev tooling bump (`@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0, `@cldmv/vitest-runner` 2.0.2) plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.8.md))
 - **v1.0.7** (November 2026) — generic CommonJS shim and a per-module `dist/` build; `require()` still returns the `StubbornTCP` class ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.7.md))
 - **v1.0.6** (November 2026) — `engines.node` is the runtime floor (`>=14.0.0`) again; the Node.js 22.22.0 toolchain floor moves to `devEngines` ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.6.md))
-- **v1.0.5** (November 2026) — Node.js 22.22.0 floor and complete TypeScript declarations for the instance API ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.5.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/stubborn-tcp/tree/master/docs/changelog/) folder.**
 
