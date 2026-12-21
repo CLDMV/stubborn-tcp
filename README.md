@@ -14,17 +14,17 @@ It is built for long-lived connections to devices and services — control proto
 
 ## ✨ What's New
 
-### Latest: v1.0.10 (December 2026)
+### Latest: v1.0.11 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which passes a `--config` through to the coverage merge ([#77](https://github.com/CLDMV/stubborn-tcp/pull/77)). Dev dependency only; no runtime code changed.
-- [View full v1.0.10 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.10.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#80](https://github.com/CLDMV/stubborn-tcp/pull/80), [#82](https://github.com/CLDMV/stubborn-tcp/pull/82), [#83](https://github.com/CLDMV/stubborn-tcp/pull/83), [#84](https://github.com/CLDMV/stubborn-tcp/pull/84), [#85](https://github.com/CLDMV/stubborn-tcp/pull/85)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- [View full v1.0.11 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.11.md)
 
 ### Recent Releases
 
+- **v1.0.10** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.10.md))
 - **v1.0.9** (December 2026) — `@cldmv/vitest-runner` 2.2.1 and `@cldmv/configs` 1.7.1 (dev dependencies only); no runtime change ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.9.md))
 - **v1.0.8** (December 2026) — Dev tooling bump (`@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0, `@cldmv/vitest-runner` 2.0.2) plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.8.md))
 - **v1.0.7** (November 2026) — generic CommonJS shim and a per-module `dist/` build; `require()` still returns the `StubbornTCP` class ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.7.md))
-- **v1.0.6** (November 2026) — `engines.node` is the runtime floor (`>=14.0.0`) again; the Node.js 22.22.0 toolchain floor moves to `devEngines` ([Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.6.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/stubborn-tcp/tree/master/docs/changelog/) folder.**
 
