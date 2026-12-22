@@ -16,7 +16,7 @@ It is built for long-lived connections to devices and services — control proto
 
 ### Latest: v1.0.11 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#80](https://github.com/CLDMV/stubborn-tcp/pull/80), [#82](https://github.com/CLDMV/stubborn-tcp/pull/82), [#83](https://github.com/CLDMV/stubborn-tcp/pull/83), [#84](https://github.com/CLDMV/stubborn-tcp/pull/84), [#85](https://github.com/CLDMV/stubborn-tcp/pull/85)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#80](https://github.com/CLDMV/stubborn-tcp/pull/80), [#82](https://github.com/CLDMV/stubborn-tcp/pull/82), [#83](https://github.com/CLDMV/stubborn-tcp/pull/83), [#84](https://github.com/CLDMV/stubborn-tcp/pull/84), [#85](https://github.com/CLDMV/stubborn-tcp/pull/85), [#87](https://github.com/CLDMV/stubborn-tcp/pull/87)). The pre-commit hook also installs from a git worktree. No runtime code changed.
 - [View full v1.0.11 Changelog](https://github.com/CLDMV/stubborn-tcp/blob/master/docs/changelog/v1/v1.0.11.md)
 
 ### Recent Releases
